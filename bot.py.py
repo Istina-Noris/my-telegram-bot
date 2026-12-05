@@ -6,7 +6,7 @@ from aiogram.filters import Command
 from aiogram.types import Message
 
 # Токен берётся из переменных окружения (на BotHost он уже настроен)
-BOT_TOKEN = os.getenv(BOT_TOKEN)
+BOT_TOKEN = os.getenv(9264879490:AAED6JsQ18HW7bp-AKtSKHJAvZ4jirmAPWk)
 
 dp = Dispatcher()
 
